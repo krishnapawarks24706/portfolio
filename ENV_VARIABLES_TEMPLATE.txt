@@ -1,0 +1,51 @@
+===========================================
+VERCEL ENVIRONMENT VARIABLES
+Copy these to Vercel Dashboard
+===========================================
+
+IMPORTANT: Replace all values with your NEW credentials!
+
+-------------------------------------------
+AI Configuration
+-------------------------------------------
+GEMINI_API_KEY=your_new_gemini_api_key_here
+API_KEY=your_new_gemini_api_key_here
+
+Get from: https://aistudio.google.com/app/apikey
+
+-------------------------------------------
+Admin Panel
+-------------------------------------------
+ADMIN_EMAIL=your-email@example.com
+ADMIN_PASSWORD=your_secure_password_here
+
+-------------------------------------------
+Email Configuration (SMTP)
+-------------------------------------------
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your_16_character_app_password
+
+Gmail App Password: https://myaccount.google.com/apppasswords
+
+-------------------------------------------
+Server Configuration
+-------------------------------------------
+NODE_ENV=production
+ALLOWED_ORIGINS=https://your-project.vercel.app
+
+Update ALLOWED_ORIGINS after deployment with your actual URL!
+
+-------------------------------------------
+HOW TO ADD IN VERCEL:
+-------------------------------------------
+1. Go to: https://vercel.com/dashboard
+2. Select your project
+3. Settings → Environment Variables
+4. Add each variable above
+5. Select: Production, Preview, Development
+6. Click "Add" for each variable
+7. Redeploy: vercel --prod --force
+
+===========================================

@@ -1,0 +1,7 @@
+{
+  "name": "Personal Portfolio Website",
+  "description": "A fully responsive, single-page personal portfolio website built with React, TypeScript, and Tailwind CSS, featuring a Gemini-powered AI chatbot.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

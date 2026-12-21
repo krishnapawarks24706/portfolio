@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krishna Nitin Pawar | Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Krishna Nitin Pawar, a third-year B.Tech Computer Engineering student interested in full-stack development (React, Spring Boot), AI and Data Science. Projects, skills and certifications."
+    />
+    <meta
+      name="keywords"
+      content="Krishna Pawar, Krishna Nitin Pawar, software developer, full-stack, React, Spring Boot, Java, Python, AI, Data Science, B.Tech Computer Engineering, portfolio"
+    />
+    <meta name="author" content="Krishna Nitin Pawar" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Krishna Nitin Pawar | Software Developer" />
+    <meta
+      property="og:description"
+      content="Projects, skills and certifications of Krishna Nitin Pawar, a Computer Engineering student interested in full-stack development, AI and Data Science."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <!-- TODO: once the site has a domain, add <link rel="canonical" href="https://YOUR-DOMAIN/">, og:url, and an absolute og:image URL. -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Krishna Nitin Pawar | Software Developer" />
+    <meta name="twitter:image" content="/og-image.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/react-toastify@10.0.5/dist/ReactToastify.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/yet-another-react-lightbox@3.20.1/dist/styles.min.css"
+    />
+    <link rel="stylesheet" href="/index.css" />
+    <style>
+      :root {
+        --bg-primary: 248 250 252; /* slate-50 */
+        --bg-secondary: 255 255 255; /* white */
+        --bg-muted: 241 245 249; /* slate-100 */
+        --bg-subtle: 226 232 240; /* slate-200 */
+        --bg-accent: 14 165 233; /* sky-500 */
+        --bg-accent-hover: 2 132 199; /* sky-600 */
+
+        --text-strong: 15 23 42; /* slate-900 */
+        --text-primary: 30 41 59; /* slate-800 */
+        --text-secondary: 71 85 105; /* slate-600 */
+        --text-muted: 100 116 139; /* slate-500 */
+        --text-accent: 14 165 233; /* sky-500 */
+        --text-on-accent: 255 255 255; /* white */
+
+        --border-primary: 226 232 240; /* slate-200 */
+        --border-secondary: 203 213 225; /* slate-300 */
+
+        --bg-glass-light: 255 255 255 / 0.2;
+      }
+
+      html.dark {
+        --bg-primary: 0 0 0; /* pure black */
+        --bg-secondary: 17 17 17; /* very dark gray */
+        --bg-muted: 26 26 26; /* dark gray */
+        --bg-subtle: 38 38 38; /* medium dark gray */
+        --bg-accent: 56 189 248; /* sky-400 */
+        --bg-accent-hover: 14 165 233; /* sky-500 */
+
+        --text-strong: 255 255 255; /* white */
+        --text-primary: 245 245 245; /* very light gray */
+        --text-secondary: 163 163 163; /* light gray */
+        --text-muted: 115 115 115; /* medium gray */
+        --text-accent: 56 189 248; /* sky-400 */
+        --text-on-accent: 0 0 0; /* black on accent */
+
+        --border-primary: 38 38 38; /* dark gray border */
+        --border-secondary: 64 64 64; /* medium dark border */
+
+        --bg-glass-dark: 0 0 0 / 0.4;
+      }
+
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        #resume-page .print-controls,
+        #root > div > div > header,
+        #root > div > div > footer,
+        #root > div > div > div.fixed.bottom-6.right-6 {
+          display: none !important;
+        }
+        #resume-page {
+          --bg-primary: 255 255 255;
+          --bg-secondary: 255 255 255;
+          --text-strong: 0 0 0;
+          --text-primary: 0 0 0;
+          --text-secondary: 0 0 0;
+          --text-muted: 0 0 0;
+          --text-accent: 0 0 0;
+          --border-primary: #ccc;
+        }
+        #resume-container {
+          box-shadow: none !important;
+          border: 1px solid #ccc;
+          margin: 0;
+          max-width: 100%;
+          border-radius: 0;
+        }
+        a {
+          color: #000 !important;
+          text-decoration: none;
+        }
+        .section-title {
+          border-bottom: 2px solid #ccc !important;
+        }
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react/": "https://aistudiocdn.com/react@^19.1.1/",
+          "react": "https://aistudiocdn.com/react@^19.1.1",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+          "@google/genai": "https://aistudiocdn.com/@google/genai@^1.21.0",
+          "framer-motion": "https://aistudiocdn.com/framer-motion@^11.3.12",
+          "react-type-animation": "https://aistudiocdn.com/react-type-animation@^3.2.0",
+          "recharts": "https://aistudiocdn.com/recharts@^2.12.7",
+          "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+          "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js",
+          "gsap/": "https://aistudiocdn.com/gsap@^3.13.0/",
+          "react-hook-form": "https://aistudiocdn.com/react-hook-form@^7.52.1",
+          "@hookform/resolvers/yup": "https://aistudiocdn.com/@hookform/resolvers@^3.9.0/yup/dist/yup.mjs",
+          "yup": "https://aistudiocdn.com/yup@^1.4.0",
+          "react-toastify": "https://aistudiocdn.com/react-toastify@^10.0.5",
+          "@hookform/resolvers/": "https://aistudiocdn.com/@hookform/resolvers@^5.2.2/",
+          "nodemailer": "https://aistudiocdn.com/nodemailer@^7.0.6",
+          "yet-another-react-lightbox": "https://aistudiocdn.com/yet-another-react-lightbox@^3.20.1"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

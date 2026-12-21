@@ -1,0 +1,45 @@
+{
+  "name": "personal-portfolio-website",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"vite\"",
+    "server": "node server/index.cjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:prod": "NODE_ENV=production vite build",
+    "start": "NODE_ENV=production node server/index.cjs"
+  },
+  "dependencies": {
+    "@google/genai": "^1.21.0",
+    "@hookform/resolvers": "^5.2.2",
+    "concurrently": "^7.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "framer-motion": "^11.3.12",
+    "gsap": "^3.13.0",
+    "nodemailer": "^7.0.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.52.1",
+    "react-icons": "^5.5.0",
+    "react-toastify": "^10.0.5",
+    "react-type-animation": "^3.2.0",
+    "recharts": "^2.12.7",
+    "yet-another-react-lightbox": "^3.20.1",
+    "yup": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.13",
+    "@types/express": "^4.17.17",
+    "@types/node": "^22.14.0",
+    "@types/nodemailer": "^6.4.14",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
