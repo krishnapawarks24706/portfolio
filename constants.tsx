@@ -182,6 +182,24 @@ export const SKILLS: Skill[] = [
 export const PROJECT_PLACEHOLDER_IMAGE = '/assets/project-placeholder.svg';
 
 export const PROJECTS: Project[] = [
+    {
+    title: 'AI Voice Agent',
+    description: 'A voice agent powered by the Gemini API that handles calls, books appointments and shows activity on a dashboard.',
+    longDescription:
+      'The AI Voice Agent is a business-focused project, currently in progress. It uses the Gemini API as its language model to understand callers, handle calls and book appointments, with a dashboard to view the activity.',
+    features: [
+      'Call handling powered by the Gemini API',
+      'Appointment booking',
+      'Dashboard to view calls and appointments',
+    ],
+    imageUrl: PROJECT_PLACEHOLDER_IMAGE,
+    screenshots: [],
+    techStack: ['Gemini API'],
+    githubUrl: '[ADD AI VOICE AGENT GITHUB URL]',
+    liveUrl: 'https://ai-voice-agent-seven-ivory.vercel.app',
+    category: 'AI / NLP',
+    status: 'In Progress',
+  },
   {
     title: 'AttendanceIQ: QR & GPS Attendance System',
     description: 'A web app that marks attendance by QR scan, with location verification using the HTML5 Geolocation API.',
