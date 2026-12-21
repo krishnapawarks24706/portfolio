@@ -196,7 +196,7 @@ export const PROJECTS: Project[] = [
     screenshots: [],
     techStack: ['Gemini API'],
     githubUrl: '[ADD AI VOICE AGENT GITHUB URL]',
-    liveUrl: 'https://ai-voice-agent-seven-ivory.vercel.app',
+    liveUrl: 'https://ai-voice-agent-d6oy.vercel.app',
     category: 'AI / NLP',
     status: 'In Progress',
   },
