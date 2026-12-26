@@ -198,7 +198,6 @@ export const PROJECTS: Project[] = [
     githubUrl: '[ADD AI VOICE AGENT GITHUB URL]',
     liveUrl: 'https://ai-voice-agent-d6oy.vercel.app',
     category: 'AI / NLP',
-    status: 'In Progress',
   },
   {
     title: 'AttendanceIQ: QR & GPS Attendance System',
